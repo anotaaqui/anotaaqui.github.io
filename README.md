@@ -27,6 +27,6 @@ URL publicada: https://anotaaqui.github.io/
 Landing page: https://github.com/anotaaqui/anotaaqui.github.io
 Aplicação: https://github.com/anotaaqui/anota.aqui
 
-> **Pré-lançamento:** o repositório de código e o executável público serão
-> publicados em janeiro. O instalador não é distribuído por aqui; a landing
-> mostra o roteiro e a lista de espera.
+> **Pré-lançamento:** o repositório de código é público agora; o executável
+> público será publicado em janeiro. O instalador não é distribuído por aqui;
+> a landing mostra o roteiro e a lista de espera.
